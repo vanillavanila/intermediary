@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Draa",
+  title: "Intermediary",
   description: "Portfolio Web",
 };
 
