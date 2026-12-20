@@ -1,4 +1,3 @@
-"use client"
 import { cn } from "@/lib/utils";
 import { HexagonPattern } from "@/components/ui/hexagon-pattern";
 import { Lens } from "@/components/ui/lens";
@@ -42,7 +41,7 @@ export default function Home() {
       </Lens>
           <About  />
           <Skils  />
-          {/* <Projek /> */}
+          <Projek />
           <Footer />
     </div>
   );
